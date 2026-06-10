@@ -1,0 +1,6 @@
+{
+  "name": "Handmade Beads Jewelry",
+  "description": "A warm, craft-forward landing page for a handmade beads jewelry brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
